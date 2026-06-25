@@ -1,0 +1,5 @@
+# Pin the GNU toolchain for v2: it ships its own MinGW linker, which avoids both
+# the missing MSVC C++ build tools and git-bash's coreutils `link.exe` shadowing
+# the MSVC linker (the cause of the initial link failure).
+[toolchain]
+channel = "stable-x86_64-pc-windows-gnu"
