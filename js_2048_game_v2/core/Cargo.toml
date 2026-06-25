@@ -1,0 +1,7 @@
+[package]
+name = "twenty48_core"
+version = "0.1.0"
+edition = "2021"
+description = "Pure, dependency-free 2048 game logic (ported from the v1 JS Game class)."
+
+[dependencies]
